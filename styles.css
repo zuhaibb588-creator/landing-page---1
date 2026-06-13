@@ -1,0 +1,75 @@
+body {background-image: url(https://images.pexels.com/photos/36980067/pexels-photo-36980067.jpeg);
+    background-position: center;
+    background-image: no-repeat;
+    background-size: cover;
+    
+}
+
+
+
+
+.navbar {
+display: flex;
+gap: 200px;
+
+
+}
+img {
+    margin-top: 1px;
+    
+}
+.button {
+    display: flex;
+    margin-top: 50px;
+    gap: 30px;
+    font-size:x-large;
+    
+
+  
+}
+a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    
+}
+.heading {
+display: flex;
+margin-left: 600px;
+margin-top: 200px;
+font-size: xxx-large;
+font-weight: bolder;
+color: rgb(44, 45, 46);
+
+}
+.sub-heading {
+    display: flex;
+    margin-left: 600px;
+    font-size: larger;
+}
+.learn-more {
+    display: flex;
+    margin-left: 800px;
+    padding: 20px;
+}
+.learn-more {
+    font-size: larger;
+   
+}
+.download {
+    font-size: larger;
+    background-color: rgb(223, 223, 37);
+   
+}
+.learn-more:hover, .download:hover {
+    background-color: #444;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.learn-more, .download {
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+.learn-more: hover {
+    transform: scale(1.1);
+}
